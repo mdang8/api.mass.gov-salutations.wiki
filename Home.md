@@ -1,4 +1,4 @@
-Welcome to the api.mass.gov-salutations wiki!
+Welcome to the api.mass.gov-salutations. This is the repo what we use to test each of the wiring types of stuff we need to do in a cloud provider.
 
 # Test Data
 [https://raw.githubusercontent.com/mdang8/api.mass.gov-salutations/develop/data/salutations-data.json](https://raw.githubusercontent.com/mdang8/api.mass.gov-salutations/develop/data/salutations-data.json)
